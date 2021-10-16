@@ -34,13 +34,23 @@ The Vcc pin **should not** be connected, as the CR2032 cell is already powering 
 ## Soldering vs. Using Pogo Pins
 For programming a few b-parasites, soldering wires to the pads is reasonable. For programming many b-parasites or constantly debugging them, I recommend one of these [Pogo pin clamp](https://twitter.com/rbaron_/status/1382226349088194560). The pads are spaced by the standard 2.54mm, which is the same spacing as the usual pin headers and most protoboards use.
 
-# Build the Code & Flash It
+# Configure, Build & Flash It
 ## Get the nRF5 SDK from Nordic
 - Download the SDK from [here](https://www.nordicsemi.com/Products/Development-software/nrf5-sdk)
 - Extract the SDK
 
+## Configuring
+The file `code/b-parasite/config/prst_config.h` holds the main configuration. The only required setting is the hardware version of your b-parasite. Set it by uncommenting the corresponding line in `prst_config.h`:
+```C
+// #define PRST_VERSION_1_0_X
+// #define PRST_VERSION_1_1_X
+#define PRST_VERSION_1_2_X
+```
+
+The version of your b-parasite hardware is printed on the board itself. For more information about different hardware versions, check out [this wiki page](./versions).
+
 ## Build the Code
-Inside the b-parasite repo, go to `code/bparasite`. Set the `SDK_ROOT` environment variable to the root directory of the nRF5 SDK you extracted in the previous step. Type `make`.
+Inside the b-parasite repo, go to `code/b-parasite`. Set the `SDK_ROOT` environment variable to the root directory of the nRF5 SDK you extracted in the previous step. Type `make`.
 
 Example:
 ```bash
