@@ -4,7 +4,7 @@ Nordic's [nRF52840](https://www.nordicsemi.com/Products/nRF52840) system-on-a-ch
 To flash our b-parasite firmware to the SoC, we need a SWD programmer.
 
 # SWD programmers
-[J-Link](https://www.segger.com/products/debug-probes/j-link/) debuggers are the most popular choice of SWD programmers. The [J-Link EDU](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu/) and [J-Link EDU Mini](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/) versions are particularly attractive choices for hobbyists. You can find the EDU Mini on [Adafruit](https://www.adafruit.com/product/3571) for around $20.
+[J-Link](https://www.segger.com/products/debug-probes/j-link/) debuggers are the most popular choice of SWD programmers. The [J-Link EDU](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu/) and [J-Link EDU Mini](https://www.segger.com/products/debug-probes/j-link/models/j-link-edu-mini/) versions are good choices for hobbyists. You can find the EDU Mini on [Adafruit](https://www.adafruit.com/product/3571) for around $20.
 
 For more in-depth information on how to program generic ARM SoCs with SWD, check out [this tutorial by SparkFun](https://learn.sparkfun.com/tutorials/arm-programming/all).
 
@@ -47,7 +47,7 @@ The file `code/b-parasite/config/prst_config.h` holds the main configuration. Th
 #define PRST_VERSION_1_2_X
 ```
 
-The version of your b-parasite hardware is printed on the board itself. For more information about different hardware versions, check out [this wiki page](./versions).
+The version of your b-parasite hardware is printed on the board itself. For more information about different hardware versions, check out [this wiki page](https://github.com/rbaron/b-parasite/wiki/Hardware-Versions).
 
 ## Build the Code
 Inside the b-parasite repo, go to `code/b-parasite`. Set the `SDK_ROOT` environment variable to the root directory of the nRF5 SDK you extracted in the previous step. Type `make`.
