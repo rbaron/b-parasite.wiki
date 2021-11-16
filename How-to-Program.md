@@ -74,10 +74,10 @@ DONE nrf52840_xxaa
 ### Flash the SoftDevice
 Nordic's SoC Bluetooth Low Energy capabilities are usually implemented via their [SoftDevices](https://infocenter.nordicsemi.com/topic/ug_gsg_ses/UG/gsg/softdevices.html). These are binary blobs that ship together with their SDK. They need to be flashed independently from our firmware.
 
-This only need to be done once. The `make flash-device` command will take care of it:
+This only need to be done once. The `make flash_softdevice` command will take care of it:
 
 ```bash
-$ make flash-softdevice
+$ make flash_softdevice
 ```
 ### Flash the Firmware
 In the previous steps, we built the file `_build/nrf52840_xxaa.hex`. Typing `make flash` will flash it to the b-parasite via the SWD programmer:
@@ -96,7 +96,7 @@ The `make flash-loop` command will repeatedly try to flash the firmware. It call
 Here's my usual workflow:
 
 ```bash
-$ make flash-loop
+$ make flash_loop
 # At this point, there's gonna be a lot of output in the terminal. That's normal.
 # On the b-parasite board, briefly connect and disconnect the RST pad to GND. This will
 # cause the b-parasite to RST, and the flash-loop command will catch it before it goes
