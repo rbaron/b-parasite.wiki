@@ -14,7 +14,7 @@ You can choose to program the b-parasite while it's powered by its own CR2032 or
 ## Using the SWD power supply
 **MAKE SURE THE BATTERY IS REMOVED BEFORE YOU START!**
 Four wires should be connected between the SWD programmer and b-parasite:
-* GND - ground connection
+* Vcc - 3.3V power supplly
 * GND - ground connection
 * SWCLK - data clock
 * SWIO - data
