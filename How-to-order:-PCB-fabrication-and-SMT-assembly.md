@@ -39,7 +39,7 @@ The [kicad/parasite.csv](https://github.com/rbaron/b-parasite/blob/main/kicad/pa
 This file tells the fabrication company _where_ to put each components while placing them on board. As with the BOM file above, this is unfortunately company-specific. The [kicad/parasite-top-pos.csv](https://github.com/rbaron/b-parasite/blob/main/kicad/parasite-top-pos.csv) file contains the position of each component as required by the [JLCPCB's assembly service](https://support.jlcpcb.com/article/79-pick-place-file-for-smt-assembly). Again, this should be easily adaptable for other fabrication companies.
 
 ### Components orientations
-Sometimes engineers from JLCPCB will get in touch to confirm or suggest changes to the orientation of components (see [this comment](https://github.com/rbaron/b-parasite/issues/3#issuecomment-1082222418) and #42.
+Sometimes engineers from JLCPCB will get in touch to confirm or suggest changes to the orientation of components (see [this comment](https://github.com/rbaron/b-parasite/issues/3#issuecomment-1082222418) and [issue #42](https://github.com/rbaron/b-parasite/issues/42)).
 
 Here are some sanity checks:
 
