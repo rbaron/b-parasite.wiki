@@ -38,6 +38,12 @@ The [kicad/parasite.csv](https://github.com/rbaron/b-parasite/blob/main/kicad/pa
 ## 2. The pick-and-place file
 This file tells the fabrication company _where_ to put each components while placing them on board. As with the BOM file above, this is unfortunately company-specific. The [kicad/parasite-top-pos.csv](https://github.com/rbaron/b-parasite/blob/main/kicad/parasite-top-pos.csv) file contains the position of each component as required by the [JLCPCB's assembly service](https://support.jlcpcb.com/article/79-pick-place-file-for-smt-assembly). Again, this should be easily adaptable for other fabrication companies.
 
+### Components orientations
+Sometimes engineers from JLCPCB will get in touch to confirm or suggest changes to the orientation of components (see [this comment](https://github.com/rbaron/b-parasite/issues/3#issuecomment-1082222418) and #42. Here are some sanity checks:
+
+**Photodiode Q4** (PCB version 1.2.0) - its collector (+) should be facing left, aligned with the footprint dot:
+<img width="595" alt="Screen Shot 2022-05-18 at 20 21 52" src="https://user-images.githubusercontent.com/1573409/169117369-afd07f06-1886-477c-a795-c35469f91e63.png">
+
 ## A note on missing or unavailable components
 With the exception of the nRF52 Bluetooth module, all SMT parts in b-parasite are relatively common and fabrication companies should have a large number of them in stock. The nRF52 module ([E73-2G4M08S1C](https://www.ebyte.com/en/product-view-news.aspx?id=445)), on the other hand, is currently a little elusive, likely due to the [chip shortage](https://www.economist.com/finance-and-economics/2021/05/22/the-global-chip-shortage-is-here-for-some-time) we're currently going through.
 
