@@ -10,7 +10,7 @@ This is by far the most crucial step. To align the module with the footprint, I 
 
 Then I place the module and temporarily set it in place (video):
 
-[![Video of soldering the RF module with a soldering iron](https://img.youtube.com/vi/p60-Us5pTOY/0.jpg)](https://www.youtube.com/watch?v=p60-Us5pTOY)
+[![Aligning the module](https://img.youtube.com/vi/kN088A9HPCU/0.jpg)](https://www.youtube.com/watch?v=kN088A9HPCU)
 
 I do the fine alignment by melting the single solder joint and gently moving the module around until the all the pads on all three sides are aligned. I take my time and repeat this as many times as needed, until the alignment is as good as possible:
 ![alignedzoom](https://user-images.githubusercontent.com/1573409/195400013-960309f7-35bc-4ee4-955a-367451fe8c13.JPG)
@@ -19,7 +19,7 @@ I do the fine alignment by melting the single solder joint and gently moving the
 ### Step 3. Flux & Solder
 I apply flux and briefly place the soldering iron + a tiny bit of solder on each pad, one side at a time (video):
 
-[![Video of soldering the RF module with a hot air station](https://img.youtube.com/vi/TdL-opBWvew/0.jpg)](https://www.youtube.com/watch?v=TdL-opBWvew)
+[![Video of soldering the RF module with a soldering iron](https://img.youtube.com/vi/p60-Us5pTOY/0.jpg)](https://www.youtube.com/watch?v=p60-Us5pTOY)
 
 I find that less is more. I use just a tiny bit of solder for each pad.
 
@@ -36,8 +36,8 @@ Steps 1 and 2 are the same as for Method 1. Clean and align with a single solder
 ### Step 3. Applying Solder Paste
 It's usual to apply the solder paste before placing the component that's being soldered, but since alignment is so important, I apply the solder paste after aligning, on top of the pads.
 ### Step 4. Blasting Hot Air
-I set the hot air station to 360-400 °C and let it work its magic:
+I set the hot air station to 360-400 °C and let it work its magic (video):
 
-https://user-images.githubusercontent.com/1573409/195403067-20e43b71-866b-4962-900c-71886e8394bd.mp4
+[![Video of soldering the RF module with a hot air station](https://img.youtube.com/vi/TdL-opBWvew/0.jpg)](https://www.youtube.com/watch?v=TdL-opBWvew)
 
 I then cleanup, visually inspect and rework bad joints.
