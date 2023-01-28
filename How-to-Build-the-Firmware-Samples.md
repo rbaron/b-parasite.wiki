@@ -10,7 +10,7 @@ We support [different nRF52 SoCs in different hardware versions](https://github.
 # With Docker
 To build the `ble` sample for the `nRF52840`, revision `1.2.0`, `cd` into `code/nrf-connect/` and run:
 ```
-$ docker run --rm -v ${PWD}:/code -w /code/samples/ble nordicplayground/nrfconnect-sdk:v2.1-branch west build --build-dir ./build --pristine --board bparasite_nrf52840@1.2.0
+$ docker run --rm -v ${PWD}:/code -w /code/samples/ble nordicplayground/nrfconnect-sdk:v2.2-branch west build --build-dir ./build --pristine --board bparasite_nrf52840@1.2.0
 ```
 The output will be in `code/nrf-connect/samples/ble/build/zephyr/zephyr.hex`.
 
