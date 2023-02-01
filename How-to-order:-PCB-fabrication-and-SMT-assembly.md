@@ -1,3 +1,6 @@
+:bangbang: | Before ordering, make sure you are happy with [What to Expect from the Sensor](https://github.com/rbaron/b-parasite/wiki/What-to-Expect-from-the-Sensor)
+:---: | :---
+
 # Overview 
 This repository contains all the files needed for fabrication and assembly of b-parasites. This is usually done by submitting an order to a company that can fabricate the printed circuit board (PCB) and also mount most of the components like resistors, capacitors and oscillator (a process called SMT - surface mount technology - assembly). This page describes what files are needed, what are their purposes and where to find them.
 
