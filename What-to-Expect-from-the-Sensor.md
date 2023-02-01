@@ -11,4 +11,4 @@ The calibration has been done by taking readings while the sensor is submerged i
 This simple model does not account for other factors that can impact the readings - for example: air humidity, temperature, different types of soil, proximity to plants roots. You may experience drifts in readings due these unaccounted variables. This also means that a sensor out in the air may read values that are greater than `0%`.
 
 ## Not Continuous, Not Binary
-While b-parasite may output readings with arbitrary precision in the `[0%, 100%]` range, the issues above increase the uncertainty and variance of its values. In practice, a good mental model is to treat its output in ranges of `10%` to `20%`, effectively reducing its output space to `3` or `4` bits.
+While b-parasite may output readings with arbitrary precision in the `[0%, 100%]` range, the issues discussed above increase the uncertainty and variance of its values. In practice, a good mental model is to treat its output in ranges of `10%` to `20%`, effectively reducing its output space to `3` or `4` bits.
