@@ -30,7 +30,7 @@ In this revision, we have:
 * Two physical push buttons: one for resetting and one that is available to applications
 * Redesigned/simplified moisture sensing circuitry
 * Larger footprint pads for the nRF52 module -- easier to hand solder
-* A silkscreen diagram of an [RC circuit](https://en.wikipedia.org/wiki/RC_circuit)
+* A geeky silkscreen diagram of an [RC circuit](https://en.wikipedia.org/wiki/RC_circuit). This little duo is the working horse [in these capacitive soil moisture sensors](https://rbaron.net/blog/2021/04/05/How-capacitive-soil-moisture-sensors-work.html)
 
 All other sensors from version 1.2.x are unchanged.
 
