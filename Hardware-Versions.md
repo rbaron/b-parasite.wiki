@@ -30,6 +30,7 @@ In this revision, we have:
 * Two physical push buttons: one for resetting and one that is available to applications
 * Redesigned/simplified moisture sensing circuitry
 * Larger footprint pads for the nRF52 module -- easier to hand solder
+* A silkscreen diagram of an [RC circuit](https://en.wikipedia.org/wiki/RC_circuit)
 
 All other sensors from version 1.2.x are unchanged.
 
