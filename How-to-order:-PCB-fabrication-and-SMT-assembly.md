@@ -46,7 +46,8 @@ Sometimes engineers from JLCPCB will get in touch to confirm or suggest changes 
 
 Here are some sanity checks:
 
-**Photodiode Q4** (PCB version 1.2.0) - its collector (+) should be facing left, aligned with the footprint dot:
+#### Photodiode Q4
+Q4's collector (+) should be aligned with the footprint dot. For example, in version 1.2.0:
 <img width="595" alt="Screen Shot 2022-05-18 at 20 21 52" src="https://user-images.githubusercontent.com/1573409/169117369-afd07f06-1886-477c-a795-c35469f91e63.png">
 
 ## A note on missing or unavailable components
