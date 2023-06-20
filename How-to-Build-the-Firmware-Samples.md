@@ -8,10 +8,10 @@ We support [different nRF52 SoCs in different hardware versions](https://github.
 ![image](https://user-images.githubusercontent.com/1573409/206266899-b39159a9-d21e-42a7-aa75-d42995cd3c8a.png)
 
 # With Docker
-For example, to build the `ble` sample for the `nRF52840`, revision `1.2.0`:
+For example, let's build the `ble` sample for the `nRF52840`, revision `1.2.0`.
 
 ## Step 1.
-From the repo's root directory, cd into code/nrf-connect/:
+From the repo's root directory, cd into `code/nrf-connect/`:
 ```
 cd code/nrf-connect/
 ```
