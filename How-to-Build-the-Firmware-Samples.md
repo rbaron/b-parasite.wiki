@@ -8,7 +8,7 @@ We support [different nRF52 SoCs in different hardware versions](https://github.
 ![image](https://user-images.githubusercontent.com/1573409/206266899-b39159a9-d21e-42a7-aa75-d42995cd3c8a.png)
 
 # With Docker
-For example, let's build the `ble` sample for the `nRF52840`, revision `1.2.0`.
+For example, let's build the `ble` sample for the `nRF52840`, revision `2.0.0`.
 
 ## Step 1.
 From the repo's root directory, cd into `code/nrf-connect/`:
@@ -20,7 +20,7 @@ cd code/nrf-connect/
 
 With docker, mount the `code/` directory and set the working dir to the sample you want to build. Select the board and revision to build for:
 ```
-docker run --rm -v ${PWD}:/code -w /code/samples/ble nordicplayground/nrfconnect-sdk:v2.2-branch west build --build-dir ./build --pristine --board bparasite_nrf52840@1.2.0
+docker run --rm -v ${PWD}:/code -w /code/samples/ble nordicplayground/nrfconnect-sdk:v2.4-branch west build --build-dir ./build --pristine --board bparasite_nrf52840@2.0.0
 ```
 The output will be in `code/nrf-connect/samples/ble/build/zephyr/zephyr.hex`.
 
