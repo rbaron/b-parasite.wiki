@@ -20,7 +20,7 @@ cd code/nrf-connect/
 
 With docker, mount the `code/` directory and set the working dir to the sample you want to build. Select the board and revision to build for:
 ```
-docker run --rm -v ${PWD}:/code -w /code/samples/ble nordicplayground/nrfconnect-sdk:v2.4-branch west build --build-dir ./build --pristine --board bparasite_nrf52840@2.0.0
+docker run --rm -v ${PWD}:/code -w /code/samples/ble nordicplayground/nrfconnect-sdk:v2.5-branch west build --build-dir ./build --pristine --board bparasite_nrf52840@2.0.0
 ```
 The output will be in `code/nrf-connect/samples/ble/build/zephyr/zephyr.hex`.
 
