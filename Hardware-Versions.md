@@ -37,4 +37,5 @@ All other sensors from version 1.2.x are unchanged.
 # nRF Modules
 All versions support one of the two nRF modules:
 - [E73-2G4M08S1C](https://www.ebyte.com/en/downpdf.aspx?id=445), based on the nRF52840
+  - The [E73-2G4M08S1CX](https://www.cdebyte.com/products/E73-2G4M08S1CX/4) is an identical alternative, except it requires an external antenna.
 - [E73-2G4M08S1E](https://www.ebyte.com/en/product-view-news.html?id=1035), based on the nRF52833
