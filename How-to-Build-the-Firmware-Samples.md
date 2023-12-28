@@ -11,18 +11,11 @@ We support [different nRF52 SoCs in different hardware versions](https://github.
 For example, let's build the `ble` sample for the `nRF52840`, revision `2.0.0`.
 
 ## Step 1.
-From the repo's root directory, cd into `code/nrf-connect/`:
+From the repo's root directory:
 ```
-cd code/nrf-connect/
+docker run --rm -v ${PWD}:/repo nordicplayground/nrfconnect-sdk:v2.5-branch west build --pristine --board bparasite_nrf52840@2.0.0 --build-dir /repo/code/nrf-connect/samples/ble/build /repo/code/nrf-connect/samples/ble
 ```
-
-## Step 2.
-
-With docker, mount the `code/` directory and set the working dir to the sample you want to build. Select the board and revision to build for:
-```
-docker run --rm -v ${PWD}:/code -w /code/samples/ble nordicplayground/nrfconnect-sdk:v2.5-branch west build --build-dir ./build --pristine --board bparasite_nrf52840@2.0.0
-```
-The output will be in `code/nrf-connect/samples/ble/build/zephyr/zephyr.hex`.
+The output will be in `code/nrf-connect/samples/ble/build/zephyr/zephyr.hex`. To build other samples, replace `ble` with the other sample's name.
 
 # [Experimental/Advanced/Fun Party Trick] With GitHub Codespaces
 [GitHub Codespaces](https://github.com/features/codespaces) let you run an instance of VS Code directly in your browser. More importantly, it also supports plugins, including [nRF Connect for VS Code](https://www.nordicsemi.com/Products/Development-tools/nrf-connect-for-vs-code)! This PR introduces `.devcontainer/devcontainer.json`, which configures a Codespace with both the nRF VS Code plugin, as well as the whole nRF Connect SDK + toolchain. This lets you edit code and build the sample straight in your browser.
