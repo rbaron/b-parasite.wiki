@@ -47,10 +47,16 @@ Nordic's [nRF Connect for VS Code](https://www.nordicsemi.com/Products/Developme
 ### Calling `nrfjprog`
 This is what the nRF Connect for VS Code extension does behind the scenes. For example, once a sample is build, you can flash it from it's directory as follows:
 ```bash
-$ nrfjprog -f nrf52 --program build/zephyr/zephyr.hex --sectorerase
-[ #################### ]   4.880s | Erase file - Done erasing
-[ #################### ]   1.255s | Program file - Done programming
+nrfjprog -f nrf52 --program build/zephyr/zephyr.hex --sectorerase
 ```
+
+#### `nrfjprog` with Docker (Linux only!)
+Similarly to the instructions for [building with Docker](https://github.com/rbaron/b-parasite/wiki/How-to-Build-the-Firmware-Samples#with-docker), it is possible to use the `nrfconnect-sdk` image to flash the board:
+```bash
+docker run --privileged --rm -v ${PWD}:/workdir/project nordicplayground/nrfconnect-sdk:main \
+  nrfjprog -f nrf52 --program /workdir/project/code/nrf-connect/samples/ble/build/zephyr/zephyr.hex --sectorerase
+```
+This method is currently not available on mac OS, as USB passthrough is not supported -- see [docker/for-mac/issues/6771](https://github.com/docker/for-mac/issues/6771).
 
 ### Advanced Methods
 There are many other ways to flash the samples to the board. [Issue #43](https://github.com/rbaron/b-parasite/issues/43) discusses some of them. Notably:
