@@ -1,4 +1,4 @@
-Each firmware sample in the [code/nrf-connect/](https://github.com/rbaron/b-parasite/tree/main/code/nrf-connect) directory is a [nRF Connect SDK](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/index.html) projects.
+Each firmware sample in the [code/nrf-connect/](https://github.com/rbaron/b-parasite/tree/main/code/nrf-connect) directory is a [nRF Connect SDK](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/index.html) project.
 
 # With nRF Connect for Desktop + Visual Studio Code
 This is the [usual way of building the nRF Connect SDK samples](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/gs_programming.html#building-with-vsc). The only caveat is that, for each sample here, you also need to add the `code/nrf-connect/prstlib/` directory to your workspace in addition to the sample directory itself. The `prstlib/` contains common source code for reading sensors and also common board definitions. There is a `.code-workspace` file inside each sample that does this automatically.
