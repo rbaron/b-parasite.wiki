@@ -63,4 +63,4 @@ There are many other ways to flash the samples to the board. [Issue #43](https:/
 - [Using a blackmagic probe](https://github.com/rbaron/b-parasite/issues/43#issuecomment-1327602865), [blog post](https://1technophile.blogspot.com/2022/11/playing-with-b-parasite.html)
 - [Using a bluepill](https://github.com/rbaron/b-parasite/issues/43#issuecomment-1336617818)
 
-The [nrfmicro Wiki](https://github.com/joric/nrfmicro/wiki/Bootloader) uses the same E73 module as us, and has a great compilation of methods of flashing them.
+The [nrfmicro Wiki](https://github.com/joric/nrfmicro/wiki/Bootloader#swd-programmers) uses the same E73 module as us, and has a great compilation of methods of flashing them.
