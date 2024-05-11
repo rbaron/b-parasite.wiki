@@ -58,7 +58,9 @@ docker run --privileged --rm -v ${PWD}:/workdir/project nordicplayground/nrfconn
 ```
 This method is currently not available on mac OS, as USB passthrough is not supported -- see [docker/for-mac/issues/6771](https://github.com/docker/for-mac/issues/6771).
 
-### Advanced Methods
+# Other Methods
 There are many other ways to flash the samples to the board. [Issue #43](https://github.com/rbaron/b-parasite/issues/43) discusses some of them. Notably:
 - [Using a blackmagic probe](https://github.com/rbaron/b-parasite/issues/43#issuecomment-1327602865), [blog post](https://1technophile.blogspot.com/2022/11/playing-with-b-parasite.html)
 - [Using a bluepill](https://github.com/rbaron/b-parasite/issues/43#issuecomment-1336617818)
+
+The [nrfmicro Wiki](https://github.com/joric/nrfmicro/wiki/Bootloader) uses the same E73 module as us, and has a great compilation of methods of flashing them.
