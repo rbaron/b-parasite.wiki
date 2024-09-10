@@ -34,7 +34,11 @@ Make sure the battery is in. Three wires should be connected between the SWD pro
 The Vcc pin **should not** be connected, as the CR2032 cell is already powering the SoC. Connecting the Vcc in addition to the battery will likely damage the b-parasite, the battery or both.
 
 ## Soldering vs. Using Pogo Pins
-For programming a few b-parasites, soldering wires to the pads is reasonable. For programming many b-parasites or constantly debugging them, I recommend one of these [Pogo pin clamps](https://twitter.com/rbaron_/status/1382226349088194560). The pads are spaced by the standard 2.54mm, which is the same spacing as the usual pin headers and most protoboards use.
+For programming a few b-parasites, soldering wires to the pads is reasonable. For programming many b-parasites or constantly debugging them, I recommend one of these pogo pin clamps from aliexpress:
+
+https://github.com/user-attachments/assets/5d2bec94-c329-42dd-bfed-3c44c981e58a
+
+The pads are spaced by the standard 2.54mm, which is the same spacing as the usual pin headers and most protoboards use.
 
 # Build the Code & Flash It
 Follow [How to Build the Samples](https://github.com/rbaron/b-parasite/wiki/How-to-Build-the-Samples).
