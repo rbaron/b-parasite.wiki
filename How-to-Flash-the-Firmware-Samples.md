@@ -36,7 +36,8 @@ The Vcc pin **should not** be connected, as the CR2032 cell is already powering 
 ## Soldering vs. Using Pogo Pins
 For programming a few b-parasites, soldering wires to the pads is reasonable. For programming many b-parasites or constantly debugging them, I recommend one of these pogo pin clamps from aliexpress:
 
-https://github.com/user-attachments/assets/5d2bec94-c329-42dd-bfed-3c44c981e58a
+https://github.com/user-attachments/assets/41b7bf71-e3e8-42bd-a8aa-83ed4a2a3638
+
 
 The pads are spaced by the standard 2.54mm, which is the same spacing as the usual pin headers and most protoboards use.
 
