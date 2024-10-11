@@ -19,6 +19,9 @@ Four wires should be connected between the SWD programmer and b-parasite:
 * SWCLK - data clock
 * SWIO - data
 
+> [!NOTE]
+> Some programmers like the `J-Link EDU Mini` do not power their target. You must provide external power to b-parasite, either via a power supply or with a battery as described below. Additionally, you must connect their VTref pin to Vcc device.
+
 These pads are exposed on the b-parasite board as follows:
 
 <p align="center"> 
