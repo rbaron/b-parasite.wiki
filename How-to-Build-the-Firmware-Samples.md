@@ -13,7 +13,7 @@ For example, let's build the `ble` sample for the `nRF52840`, revision `2.0.0`.
 ## Step 1.
 From the repo's root directory:
 ```
-docker run --rm -v ${PWD}:/repo nordicplayground/nrfconnect-sdk:v2.5-branch west build --pristine --board bparasite_nrf52840@2.0.0 --build-dir /repo/code/nrf-connect/samples/ble/build /repo/code/nrf-connect/samples/ble
+docker run --rm -v ${PWD}:/repo nordicplayground/nrfconnect-sdk:v2.7-branch west build --pristine --board bparasite@2.0.0/nrf52840 --build-dir /repo/code/nrf-connect/samples/ble/build /repo/code/nrf-connect/samples/ble
 ```
 The output will be in `code/nrf-connect/samples/ble/build/zephyr/zephyr.hex`. To build other samples, replace `ble` with the other sample's name.
 
