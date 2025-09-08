@@ -45,7 +45,7 @@ https://github.com/user-attachments/assets/41b7bf71-e3e8-42bd-a8aa-83ed4a2a3638
 The pads are spaced by the standard 2.54mm, which is the same spacing as the usual pin headers and most protoboards use.
 
 # Build the Code & Flash It
-Follow [How to Build the Samples](https://github.com/rbaron/b-parasite/wiki/How-to-Build-the-Samples).
+Follow [How to Build the Samples](https://github.com/rbaron/b-parasite/wiki/How-to-Build-the-Firmware-Samples).
 
 ## Options for Flashing
 ### The Standard Way
