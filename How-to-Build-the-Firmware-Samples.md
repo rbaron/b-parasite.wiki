@@ -3,9 +3,12 @@ Each firmware sample in the [code/nrf-connect/](https://github.com/rbaron/b-para
 # With nRF Connect for Desktop + Visual Studio Code
 This is the [usual way of building the nRF Connect SDK samples](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/gs_programming.html#building-with-vsc). The only caveat is that, for each sample here, you also need to add the `code/nrf-connect/prstlib/` directory to your workspace in addition to the sample directory itself. The `prstlib/` contains common source code for reading sensors and also common board definitions. There is a `.code-workspace` file inside each sample that does this automatically.
 
-We support [different nRF52 SoCs in different hardware versions](https://github.com/rbaron/b-parasite/wiki/Hardware-Versions), and you can select them as normally done in the nRF Connect VSCode extension:
+We support [different nRF52 SoCs in different hardware versions](https://github.com/rbaron/b-parasite/wiki/Hardware-Versions), and you can select them as normally done in the nRF Connect VSCode extension.
 
-![image](https://user-images.githubusercontent.com/1573409/206266899-b39159a9-d21e-42a7-aa75-d42995cd3c8a.png)
+> [!IMPORTANT]  
+> Make sure to select version `2.7.0` for **both** the SDK and the toolchain, as in the screenshot below.
+
+<img width="492" height="277" alt="Build instructions on VSCode" src="https://github.com/user-attachments/assets/3d3e9824-9dae-482c-8193-d75749940efe" />
 
 # With Docker
 For example, let's build the `ble` sample for the `nRF52840`, revision `2.0.0`.
