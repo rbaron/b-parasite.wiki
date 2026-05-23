@@ -1,7 +1,7 @@
 Firmware samples live in the [code/samples/](https://github.com/rbaron/b-parasite/tree/main/code/samples) directory. The parent [code/](https://github.com/rbaron/b-parasite/tree/main/code) directory is a [`west` workspace](https://docs.zephyrproject.org/latest/develop/west/workspaces.html).
 
 # Pre-Built Binaries
-Samples built with the default configs are readily available in the [releases page](https://github.com/rbaron/b-parasite/releases). This is the easist way to get started.
+Samples built with the default configs are readily available in the [releases page](https://github.com/rbaron/b-parasite/releases). This is the easiest way to get started.
 
 # With nRF Connect for Desktop + Visual Studio Code
 
