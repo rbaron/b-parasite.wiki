@@ -20,7 +20,7 @@ In the VSCode nRF Connect Extension, select `Open an existing application` and a
 <img width="449" height="263" alt="Build setup" src="https://github.com/user-attachments/assets/8716b7f6-df84-4bd3-b9f9-a1e1b8cdd0dd" />
 
 # With Docker
-The [code/scripts/build-with-docker.sh](./code/scripts/build-with-docker.sh) is a thin wrapper around docker:
+The [code/scripts/build-with-docker.sh](https://github.com/rbaron/b-parasite/tree/main/code/scripts/build-with-docker.sh) is a thin wrapper around the `docker` cli:
 
 ```bash
 cd code/
@@ -38,6 +38,7 @@ env:
 For example, building the `ble` sample for the `nrf52840` on revision `2.0.0`:
 
 ```bash
+cd code/
 ./scripts/build-with-docker.sh ble nrf52840 2.0.0
 
 ...
