@@ -1,24 +1,58 @@
-Each firmware sample in the [code/nrf-connect/](https://github.com/rbaron/b-parasite/tree/main/code/nrf-connect) directory is a [nRF Connect SDK](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/index.html) project.
+Firmware samples live in the [code/samples/](https://github.com/rbaron/b-parasite/tree/main/code/samples) directory. The parent [code/](https://github.com/rbaron/b-parasite/tree/main/code) directory is a [`west` workspace](https://docs.zephyrproject.org/latest/develop/west/workspaces.html).
+
+# Pre-Built Binaries
+Samples built with the default configs are readily available in the [releases page](https://github.com/rbaron/b-parasite/releases). This is the easist way to get started.
 
 # With nRF Connect for Desktop + Visual Studio Code
-This is the [usual way of building the nRF Connect SDK samples](https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/gs_programming.html#building-with-vsc). The only caveat is that, for each sample here, you also need to add the `code/nrf-connect/prstlib/` directory to your workspace in addition to the sample directory itself. The `prstlib/` contains common source code for reading sensors and also common board definitions. There is a `.code-workspace` file inside each sample that does this automatically.
 
-We support [different nRF52 SoCs in different hardware versions](https://github.com/rbaron/b-parasite/wiki/Hardware-Versions), and you can select them as normally done in the nRF Connect VSCode extension.
+Clone the repo and initialize the `west` workspace in the `code/` directory:
+```bash
+cd code/
+west init -l prstlib
+west update --narrow --fetch-opt=--depth=1
 
-> [!IMPORTANT]  
-> Make sure to select version `2.7.0` for **both** the SDK and the toolchain, as in the screenshot below.
+# Open VSCode on code/
+code .
+```
 
-<img width="492" height="277" alt="Build instructions on VSCode" src="https://github.com/user-attachments/assets/3d3e9824-9dae-482c-8193-d75749940efe" />
+In the VSCode nRF Connect Extension, select `Open an existing application` and add one one the sample's directory (e.g.: `code/samples/ble`). Add a build configuration, and make sure to select the appropriate [hardware target and version](https://github.com/rbaron/b-parasite/wiki/Hardware-Versions):
+
+<img width="449" height="263" alt="Build setup" src="https://github.com/user-attachments/assets/8716b7f6-df84-4bd3-b9f9-a1e1b8cdd0dd" />
 
 # With Docker
-For example, let's build the `ble` sample for the `nRF52840`, revision `2.0.0`.
+The [code/scripts/build-with-docker.sh](./code/scripts/build-with-docker.sh) is a thin wrapper around docker:
 
-## Step 1.
-From the repo's root directory:
+```bash
+cd code/
+
+./scripts/build-with-docker.sh --help
+usage: build.sh <sample> [soc] [revision]
+  sample    blinky | input | ble | soil-read-loop | zigbee
+  soc       nrf52840 (default) | nrf52833
+  revision  2.0.0 (default) | 1.2.0 | 1.1.0 | 1.0.0
+
+env:
+  CMAKE_EXTRA   extra -D… flags appended to west build
 ```
-docker run --rm -v ${PWD}:/repo nordicplayground/nrfconnect-sdk:v2.7-branch west build --pristine --board bparasite@2.0.0/nrf52840 --build-dir /repo/code/nrf-connect/samples/ble/build /repo/code/nrf-connect/samples/ble
+
+For example, building the `ble` sample for the `nrf52840` on revision `2.0.0`:
+
+```bash
+./scripts/build-with-docker.sh ble nrf52840 2.0.0
+
+...
+
+225/225] Linking C executable zephyr/zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      200244 B         1 MB     19.10%
+             RAM:       30588 B       256 KB     11.67%
+        IDT_LIST:          0 GB        32 KB      0.00%
+[8/10] Completed 'ble'
+[9/10] cd /workspace/samples/ble/build_nrf52840_2.0.0/_sysbuild && /usr/bin/cmake -E true
+[10/10] Generating ../merged.hex
 ```
-The output will be in `code/nrf-connect/samples/ble/build/zephyr/zephyr.hex`. To build other samples, replace `ble` with the other sample's name.
+
+The built binary will be in `samples/ble/build_nrf52840_2.0.0/merged.hex`.
 
 # [Experimental/Advanced/Fun Party Trick] With GitHub Codespaces
 [GitHub Codespaces](https://github.com/features/codespaces) let you run an instance of VS Code directly in your browser. More importantly, it also supports plugins, including [nRF Connect for VS Code](https://www.nordicsemi.com/Products/Development-tools/nrf-connect-for-vs-code)! This PR introduces `.devcontainer/devcontainer.json`, which configures a Codespace with both the nRF VS Code plugin, as well as the whole nRF Connect SDK + toolchain. This lets you edit code and build the sample straight in your browser.
